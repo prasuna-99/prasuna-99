@@ -8,6 +8,9 @@
 
 <p align="center">   <img src="https://komarev.com/ghpvc/?username=prasuna-99&label=Profile%20Views&color=6366F1&style=flat-square" alt="Profile views" /> </p>
 </div>
+
+---
+
 ## 👩‍💻 About Me
 
 - 🔭 I’m currently working on the [MLBB project](https://github.com/prasuna-99/MLBB_project)
