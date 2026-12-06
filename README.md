@@ -2,15 +2,11 @@
 
 # Hi 👋, I'm Prasuna Shahi Dulal
 
-### A passionate frontend developer from Nepal 🇳🇵
+<h3 align="center">Aspiring Full-Stack Developer | Frontend Enthusiast | Creative Problem Solver</h3>
 
-*Learning full-stack web development, one project at a time.*
+<p align="center">   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Building+Ideas+Into+Web+Experiences;Learning+Full-Stack+Development;Exploring+Code%2C+Design+%26+Creativity" alt="Typing SVG" /> </p>
 
-<img src="https://komarev.com/ghpvc/?username=prasuna-99&label=Profile%20views&color=48b40e&style=flat" alt="Profile views" />
-
-</div>
-
----
+<p align="center">   <img src="https://komarev.com/ghpvc/?username=prasuna-99&label=Profile%20Views&color=6366F1&style=flat-square" alt="Profile views" /> </p>
 
 ## 👩‍💻 About Me
 
