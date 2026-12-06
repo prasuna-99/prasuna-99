@@ -104,7 +104,7 @@ React → Node.js → Express.js → MongoDB
 ## 🤝 Connect With Me
 
 <p>
-  <a href="www.linkedin.com/in/prasuna-shahidulal-a52587447" target="_blank" rel="noreferrer">
+  <a href="https://www.linkedin.com/in/prasuna-shahidulal-a52587447/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="35" width="45" />
   </a>
   <a href="https://instagram.com/pr_charlie_" target="_blank" rel="noreferrer">
